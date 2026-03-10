@@ -1,0 +1,7 @@
+data/
+dataset_part*.zip
+__pycache__/
+*.pyc
+eda_out.txt
+.ipynb_checkpoints/
+submission.zip
